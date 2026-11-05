@@ -643,8 +643,8 @@ p { text-wrap: pretty; }
 .footer-insta { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; text-decoration: none; transition: color .2s; }
 .footer-insta:hover { color: var(--shore); }
 .footer-social { display: flex; flex-wrap: wrap; gap: 6px 22px; }
-.footer-legal { display: flex; flex-wrap: wrap; gap: 4px 18px; }
-.footer-legal a { color: var(--mist); text-decoration: none; }
+.site-footer .footer-legal { display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: .8125rem; }
+.footer-legal a { color: var(--shore); text-decoration: none; }
 .footer-legal a:hover { color: var(--white); text-decoration: underline; }
 .site-footer h3 { font-family: var(--f-label); font-size: .6875rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--shore); margin-bottom: 16px; }
 .site-footer ul { display: grid; gap: 9px; font-size: .9375rem; color: var(--mist); }
