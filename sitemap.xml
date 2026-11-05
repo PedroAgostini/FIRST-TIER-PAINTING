@@ -2,21 +2,33 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://first.escolats.com.br/</loc>
-    <lastmod>2026-10-27</lastmod>
+    <loc>https://firsttierpainting.com/</loc>
+    <lastmod>2026-11-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://first.escolats.com.br/assets/fotos/hero/fachada-board-batten.jpg</image:loc>
+      <image:loc>https://firsttierpainting.com/assets/fotos/hero/fachada-board-batten.jpg</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://first.escolats.com.br/assets/fotos/resultados/deck-madeira-dourada.webp</image:loc>
+      <image:loc>https://firsttierpainting.com/assets/fotos/resultados/deck-madeira-dourada.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://first.escolats.com.br/assets/fotos/resultados/cozinha-armarios-brancos.webp</image:loc>
+      <image:loc>https://firsttierpainting.com/assets/fotos/resultados/cozinha-armarios-brancos.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://first.escolats.com.br/assets/fotos/resultados/fachada-cinza-garagem-vinho.webp</image:loc>
+      <image:loc>https://firsttierpainting.com/assets/fotos/resultados/fachada-cinza-garagem-vinho.webp</image:loc>
     </image:image>
+  </url>
+  <url>
+    <loc>https://firsttierpainting.com/privacy-policy</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://firsttierpainting.com/terms-of-use</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
 </urlset>

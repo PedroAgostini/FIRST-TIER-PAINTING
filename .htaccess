@@ -1,6 +1,7 @@
 # ==============================================================
 # First Tier Painting | Apache configuration
-# Test environment: https://first.escolats.com.br
+# Production: https://firsttierpainting.com
+# Pages (no .html in the URL): /  /404  /redirect  /terms-of-use  /privacy-policy  /clean-cache
 # ==============================================================
 
 Options -Indexes -MultiViews
@@ -33,6 +34,11 @@ ErrorDocument 403 /404
   # --- 2. Drop www ----------------------------------------------
   RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
   RewriteRule ^ https://%1%{REQUEST_URI} [L,R=301]
+
+  # --- 2b. Short aliases for the contact card and legal pages ----
+  RewriteRule ^(card|links|contact)/?$ /redirect [R=301,L,NC]
+  RewriteRule ^privacy/?$ /privacy-policy [R=301,L,NC]
+  RewriteRule ^(terms|terms-of-service|terms-and-conditions)/?$ /terms-of-use [R=301,L,NC]
 
   # --- 3. Antispam: bad bots and exploit probes -----------------
   RewriteCond %{HTTP_USER_AGENT} (ahrefsbot|mj12bot|semrushbot|dotbot|petalbot|bytespider|blexbot|dataforseobot|serpstatbot|megaindex|zoominfobot|seekport|barkrowler|masscan|nikto|sqlmap|zgrab) [NC]
@@ -85,8 +91,8 @@ ErrorDocument 403 /404
   # Turn on once HTTPS is confirmed on the final domain:
   # Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
 
-  # Test environment must stay out of search results.
-  # This only matches the test host, so it switches itself off on the real domain.
+  # The old test host (first.escolats.com.br) stays out of search results.
+  # It never matches firsttierpainting.com, so production is indexed normally.
   <If "%{HTTP_HOST} =~ /^first\.escolats\.com\.br$/i">
     Header always set X-Robots-Tag "noindex, nofollow"
   </If>

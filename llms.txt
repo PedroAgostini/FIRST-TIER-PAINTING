@@ -4,8 +4,9 @@
 
 Key facts:
 
+- Website: https://firsttierpainting.com
 - Phone and text: +1 (407) 305-1727
-- Email: Info@firsttierpainting.com
+- Email: firsttierpainting.com@firsttierpainting.com
 - Based in: Worcester, MA 01607
 - Service area: Central Massachusetts (customers confirm by ZIP code)
 - Hours: Monday to Saturday, 7 AM to 7 PM
@@ -16,24 +17,28 @@ Key facts:
 
 ## Main page
 
-- [Home](https://first.escolats.com.br/): services, painting process, project photos, reviews, FAQ and the free estimate form
+- [Home](https://firsttierpainting.com/): services, painting process, project photos, reviews, FAQ and the free estimate form
 
 ## Services
 
-- [Interior Painting](https://first.escolats.com.br/#services): walls, ceilings and trim with clean, washable paint
-- [Exterior Painting](https://first.escolats.com.br/#services): siding, trim and wood boards protected from moisture
-- [Cabinet Painting](https://first.escolats.com.br/#services): smooth, grease-resistant finish on wood cabinets
-- [Deck Painting and Staining](https://first.escolats.com.br/#services): protection before moisture rots and cracks the wood
-- [Power Washing](https://first.escolats.com.br/#services): moss, dirt and mold removed from siding, patios and walks
-- [Commercial Painting](https://first.escolats.com.br/#services): offices and stores kept clean and sharp
+- [Interior Painting](https://firsttierpainting.com/#services): walls, ceilings and trim with clean, washable paint
+- [Exterior Painting](https://firsttierpainting.com/#services): siding, trim and wood boards protected from moisture
+- [Cabinet Painting](https://firsttierpainting.com/#services): smooth, grease-resistant finish on wood cabinets
+- [Deck Painting and Staining](https://firsttierpainting.com/#services): protection before moisture rots and cracks the wood
+- [Power Washing](https://firsttierpainting.com/#services): moss, dirt and mold removed from siding, patios and walks
+- [Commercial Painting](https://firsttierpainting.com/#services): offices and stores kept clean and sharp
 - Also: doors, stairs, windows, gutters, furniture, spray finishes, post construction cleaning and small prep repairs
 
 ## How it works
 
-- [Process](https://first.escolats.com.br/#how): 1. send your details, 2. get your estimate after a visit, 3. enjoy fresh paint on your schedule
-- [Free estimate form](https://first.escolats.com.br/#estimate): service, ZIP code, timeline and contact preference
+- [Process](https://firsttierpainting.com/#how): 1. send your details, 2. get your estimate after a visit, 3. enjoy fresh paint on your schedule
+- [Free estimate form](https://firsttierpainting.com/#estimate): service, ZIP code, timeline and contact preference
+- [Reviews](https://firsttierpainting.com/#reviews): feedback from homeowners on interior, cabinet and exterior work
 
 ## Optional
 
-- [FAQ](https://first.escolats.com.br/#faq): estimate timing, winter exterior work, furniture, wallpaper and drywall, service area
-- [Sitemap](https://first.escolats.com.br/sitemap.xml)
+- [FAQ](https://firsttierpainting.com/#faq): estimate timing, winter exterior work, furniture, wallpaper and drywall, service area
+- [Contact card](https://firsttierpainting.com/redirect): website, Instagram, Facebook, phone and email in one place
+- [Privacy Policy](https://firsttierpainting.com/privacy-policy)
+- [Terms of Use](https://firsttierpainting.com/terms-of-use)
+- [Sitemap](https://firsttierpainting.com/sitemap.xml)

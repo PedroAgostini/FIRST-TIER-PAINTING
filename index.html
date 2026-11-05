@@ -6,7 +6,7 @@
   <title>First Tier Painting | Worcester, MA House Painters | Free Estimate</title>
   <meta name="description" content="Interior, exterior and cabinet painting in Worcester and Central Massachusetts. Owner operated, on schedule, zero mess. Text (407) 305-1727 for a free estimate.">
   <meta name="theme-color" content="#121E30">
-  <link rel="canonical" href="https://first.escolats.com.br/">
+  <link rel="canonical" href="https://firsttierpainting.com/">
 
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -18,10 +18,10 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="First Tier Painting">
   <meta property="og:locale" content="en_US">
-  <meta property="og:url" content="https://first.escolats.com.br/">
+  <meta property="og:url" content="https://firsttierpainting.com/">
   <meta property="og:title" content="First Tier Painting | Worcester, MA">
   <meta property="og:description" content="Durable interior and exterior painting built for Massachusetts weather. Free estimates.">
-  <meta property="og:image" content="https://first.escolats.com.br/assets/fotos/hero/fachada-board-batten.jpg">
+  <meta property="og:image" content="https://firsttierpainting.com/assets/fotos/hero/fachada-board-batten.jpg">
   <meta property="og:image:width" content="1600">
   <meta property="og:image:height" content="1200">
   <meta name="twitter:card" content="summary_large_image">
@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&family=Lexend+Zetta:wght@500;600&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="assets/fotos/hero/fachada-board-batten.jpg">
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261027">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261105b">
 
   <script type="application/ld+json">
   {
@@ -39,14 +39,14 @@
     "name": "First Tier Painting",
     "slogan": "Quality Beyond Expectations",
     "telephone": "+1-407-305-1727",
-    "email": "Info@firsttierpainting.com",
-    "url": "https://first.escolats.com.br/",
-    "image": "https://first.escolats.com.br/assets/fotos/hero/fachada-board-batten.jpg",
-    "logo": "https://first.escolats.com.br/android-chrome-512x512.png",
+    "email": "firsttierpainting.com@firsttierpainting.com",
+    "url": "https://firsttierpainting.com/",
+    "image": "https://firsttierpainting.com/assets/fotos/hero/fachada-board-batten.jpg",
+    "logo": "https://firsttierpainting.com/android-chrome-512x512.png",
     "address": { "@type": "PostalAddress", "addressLocality": "Worcester", "addressRegion": "MA", "postalCode": "01607", "addressCountry": "US" },
     "areaServed": "Central Massachusetts",
     "openingHours": "Mo-Sa 07:00-19:00",
-    "sameAs": ["https://www.instagram.com/firsttierpainting/"]
+    "sameAs": ["https://www.instagram.com/firsttierpainting/", "https://www.facebook.com/firsttierpainting"]
   }
   </script>
 </head>
@@ -388,7 +388,7 @@
         <div class="estimate-info">
           <ul class="contact-list">
             <li><svg class="ic"><use href="#i-phone"/></svg><div><span>Call</span><a href="tel:+14073051727">(407) 305-1727</a></div></li>
-            <li><svg class="ic"><use href="#i-mail"/></svg><div><span>Email</span><a href="mailto:Info@firsttierpainting.com">Info@firsttierpainting.com</a></div></li>
+            <li><svg class="ic"><use href="#i-mail"/></svg><div><span>Email</span><a href="mailto:firsttierpainting.com@firsttierpainting.com">firsttierpainting.com@firsttierpainting.com</a></div></li>
           </ul>
           <div class="map">
             <iframe title="Map of Worcester, Massachusetts" src="https://www.google.com/maps?q=Worcester,+MA+01607&amp;z=11&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
@@ -396,8 +396,12 @@
           </div>
         </div>
 
-        <!-- Replace YOUR_FORM_ID with the Formspree form ID -->
-        <form class="wizard" data-wizard data-endpoint="https://formspree.io/f/YOUR_FORM_ID" novalidate>
+        <!-- Lead delivery: Web3Forms (email alert) + CRM webhook. See assets/js/main.js -->
+        <form class="wizard" id="form01" data-wizard
+              data-form-id="form01"
+              data-web3forms-key="3892728a-928c-4c4e-8cdc-f69291337187"
+              data-webhook="https://ironwarden.eusouts.com/hooks/leads/keqMaCTIldNfM0IeSncV9Lo3UjiqwmhqoxTU-qcMzbc"
+              novalidate>
           <ol class="wizard-progress" aria-hidden="true">
             <li class="is-on"><span>1</span>Project</li>
             <li><span>2</span>Details</li>
@@ -451,6 +455,7 @@
             <p class="err" data-err="send" hidden>That did not go through. Check your connection and try again, or text us at (407) 305-1727.</p>
             <p class="err" data-err="spam" hidden>Please remove website links from your message and send again.</p>
             <p class="err" data-err="repeat" hidden>We already got your request. Give us a minute, or text us at (407) 305-1727.</p>
+            <p class="err" data-err="email" hidden>Please use a personal or work email, or leave the email field empty.</p>
           </fieldset>
 
           <div class="wizard-nav">
@@ -458,7 +463,7 @@
             <button class="btn btn-tier" type="button" data-next>Continue <svg class="ic"><use href="#i-arrow"/></svg></button>
             <button class="btn btn-tier" type="submit" data-submit hidden>Send My Request <svg class="ic"><use href="#i-arrow"/></svg></button>
           </div>
-          <p class="wizard-note">No spam, no sharing. We only use your number to send your estimate.</p>
+          <p class="wizard-note">By sending, you agree that First Tier Painting may call or text you about your estimate. Message and data rates may apply. Reply STOP to opt out. See our <a href="/privacy-policy">Privacy Policy</a> and <a href="/terms-of-use">Terms of Use</a>.</p>
 
           <div class="wizard-done" data-done hidden tabindex="-1">
             <h3><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Got it. Your request is in.</h3>
@@ -474,7 +479,11 @@
       <div class="footer-brand">
         <img src="assets/logo/logo-horizontal-white.webp" alt="First Tier Painting" width="240" height="91" loading="lazy">
         <p>Interior, exterior and cabinet painting for homes and businesses in Worcester and Central Massachusetts.</p>
-        <a class="footer-insta" href="https://www.instagram.com/firsttierpainting/" target="_blank" rel="noopener"><svg class="ic"><use href="#i-insta"/></svg>@firsttierpainting</a>
+        <div class="footer-social">
+          <a class="footer-insta" href="https://www.instagram.com/firsttierpainting/" target="_blank" rel="noopener"><svg class="ic"><use href="#i-insta"/></svg>Instagram</a>
+          <!-- Facebook: confirm this URL once the business page is created -->
+          <a class="footer-insta" href="https://www.facebook.com/firsttierpainting" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24"><path d="M14.5 21v-7.5h2.7l.5-3.2h-3.2V8.2c0-1 .4-1.7 1.8-1.7h1.5V3.7c-.7-.1-1.5-.2-2.3-.2-2.5 0-4.2 1.5-4.2 4.3v2.5H8.5v3.2h2.8V21"/></svg>Facebook</a>
+        </div>
       </div>
       <div>
         <h3>Services</h3>
@@ -502,7 +511,7 @@
         <ul>
           <li><a href="sms:+14073051727">Text (407) 305-1727</a></li>
           <li><a href="tel:+14073051727">Call (407) 305-1727</a></li>
-          <li><a href="mailto:Info@firsttierpainting.com">Info@firsttierpainting.com</a></li>
+          <li><a href="mailto:firsttierpainting.com@firsttierpainting.com">firsttierpainting.com@firsttierpainting.com</a></li>
           <li>Mon to Sat, 7 AM to 7 PM</li>
           <li>Worcester, MA 01607</li>
         </ul>
@@ -510,6 +519,11 @@
     </div>
     <div class="wrap footer-base">
       <p>&copy; 2026 First Tier Painting. All rights reserved.</p>
+      <ul class="footer-legal">
+        <li><a href="/privacy-policy">Privacy Policy</a></li>
+        <li><a href="/terms-of-use">Terms of Use</a></li>
+        <li><a href="/redirect">Contact Card</a></li>
+      </ul>
       <p class="tagline">Developed by <a href="https://eusouts.com.br/" target="_blank" rel="noopener">Eu Sou TS</a></p>
     </div>
   </footer>
@@ -522,8 +536,8 @@
 
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
-  <script src="assets/js/antispam.js?v=20261027" defer></script>
-  <script src="assets/js/main.js?v=20261027" defer></script>
-  <script type="module" src="assets/js/house3d.js?v=20261027"></script>
+  <script src="assets/js/antispam.js?v=20261105b" defer></script>
+  <script src="assets/js/main.js?v=20261105b" defer></script>
+  <script type="module" src="assets/js/house3d.js?v=20261105"></script>
 </body>
 </html>

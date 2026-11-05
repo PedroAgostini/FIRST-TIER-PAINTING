@@ -1,8 +1,9 @@
 /* TEAM */
 
   Client: First Tier Painting
+  Site: https://firsttierpainting.com
   Location: Worcester, Massachusetts, USA
-  Contact: Info@firsttierpainting.com
+  Contact: firsttierpainting.com@firsttierpainting.com
   Instagram: @firsttierpainting
 
   Design and development: Eu Sou TS
@@ -12,15 +13,17 @@
 /* THANKS */
 
   Project photos: First Tier Painting job archive
+  Reviews: First Tier Painting customers
   Power Washing card: AI generated illustration, labeled as illustrative
 
 /* SITE */
 
-  Last update: 2026/10/27
+  Last update: 2026/11/05
   Language: English
   Doctype: HTML5
   Standards: HTML5, CSS3, ES2020
+  Pages: Home, Contact Card (/redirect), Privacy Policy, Terms of Use, 404
   Components: GSAP 3.12 + ScrollTrigger, Three.js r160
   Fonts: Lexend, Lexend Zetta (Google Fonts)
-  Forms: Formspree
+  Forms: Web3Forms + CRM webhook
   Software: Visual Studio Code

@@ -7,7 +7,7 @@
 **Site institucional one page para uma empresa de pintura em Worcester, Massachusetts (EUA).**
 Feito para converter tráfego pago em pedidos de orçamento por texto, ligação ou formulário.
 
-[![Ambiente de teste](https://img.shields.io/badge/teste-first.escolats.com.br-3363AC?style=for-the-badge)](https://first.escolats.com.br)
+[![Site](https://img.shields.io/badge/site-firsttierpainting.com-3363AC?style=for-the-badge)](https://firsttierpainting.com)
 ![HTML5](https://img.shields.io/badge/HTML5-121E30?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-121E30?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-121E30?style=for-the-badge&logo=javascript&logoColor=white)
@@ -47,7 +47,7 @@ O conceito visual nasce da **logo**: o pincel em forma de "F" nas cores navy e a
 | 🖌️ | **Pincel no scroll** | Na seção "How It Works", um pincel pinta os três passos com borda de cerdas. Tudo fica pintado quando a faixa chega ao meio da tela. |
 | 📝 | **Orçamento em 3 passos** | Formulário com serviço, ZIP, prazo e contato preferido. O formulário rápido do hero já preenche o serviço e o ZIP. |
 | 💬 | **Texto em primeiro lugar** | O cliente prefere SMS, então a barra fixa do mobile coloca **Text Us** como ação principal. |
-| 🛡️ | **Antispam** | Campo oculto, tempo mínimo na página, interação real, bloqueio de links e espera de 1 minuto entre envios, mais o filtro do Formspree. |
+| 🛡️ | **Antispam** | Campo oculto, tempo mínimo na página, interação real, bloqueio de links e espera de 1 minuto entre envios, mais o filtro do Web3Forms. |
 | 🖼️ | **Galeria com zoom** | Mosaico de fotos reais com visualização em tela cheia, navegável pelo teclado. |
 | 📱 | **Responsivo revisado** | Testado em 375, 390, 768, 1024, 1366 e 1920 px, além de celular deitado. |
 | ♿ | **Acessibilidade** | Contraste WCAG AA, áreas de toque de 44 px, foco visível e versão sem animação para `prefers-reduced-motion`. |
@@ -73,15 +73,19 @@ O conceito visual nasce da **logo**: o pincel em forma de "F" nas cores navy e a
 
 ```
 FIRST-TIER-PAINTING/
-├── index.html              # Página única
-├── 404.html                # Página de erro (servida em /404)
+├── index.html              # Página principal (/)
+├── redirect.html           # Cartão de visitas digital (/redirect)
+├── privacy-policy.html     # Política de privacidade (/privacy-policy)
+├── terms-of-use.html       # Termos de uso (/terms-of-use)
+├── 404.html                # Página de erro (/404)
 ├── clean-cache.php         # Limpa o cache do navegador (/clean-cache)
 ├── .htaccess               # URLs limpas, HTTPS, cache, segurança e antispam
 ├── robots.txt · sitemap.xml · llms.txt · humans.txt
 ├── site.webmanifest        # PWA: nome, cores e ícones
 ├── favicon.ico · *.png     # Favicons gerados a partir da logo
 ├── assets/
-│   ├── css/styles.css      # Sistema visual completo
+│   ├── css/styles.css      # Sistema visual da página principal
+│   ├── css/pages.css       # Estilos de /404, /redirect e páginas legais
 │   ├── js/main.js          # Menu, formulário, galeria e animações (GSAP)
 │   ├── js/house3d.js       # Cena 3D da casa (Three.js, carregada sob demanda)
 │   ├── js/antispam.js      # Proteção do formulário
@@ -110,33 +114,39 @@ Depois abra `http://localhost:5500`.
 
 1. Envie todos os arquivos da raiz para a pasta pública do domínio (`public_html`).
 2. Confirme que o HTTPS está ativo; o `.htaccess` redireciona tudo para `https://` e remove o `www`.
-3. Depois de cada atualização, abra **`/clean-cache`** para ver a versão nova. Ao alterar CSS ou JS, troque o `?v=20261027` no `index.html` para que todos os visitantes recebam os arquivos novos.
+3. Depois de cada atualização, abra **`/clean-cache`** para ver a versão nova. Ao alterar CSS ou JS, troque o `?v=20261105` nas páginas para que todos os visitantes recebam os arquivos novos.
 
-### URLs limpas
+### Páginas e URLs limpas
 
-| Acesso | Resultado |
-|---|---|
-| `/index.html` | redireciona para `/` |
-| `/404.html` | redireciona para `/404` |
-| `/qualquer-coisa` | mostra a página 404 com status 404 |
+Nenhuma URL do site mostra `.html`.
+
+| Página | URL | Atalhos que redirecionam para ela |
+|---|---|---|
+| Principal | `/` | `/index`, `/index.html` |
+| Cartão de visitas | `/redirect` | `/card`, `/links`, `/contact`, `/redirect.html` |
+| Política de privacidade | `/privacy-policy` | `/privacy`, `/privacy-policy.html` |
+| Termos de uso | `/terms-of-use` | `/terms`, `/terms-of-service`, `/terms-and-conditions` |
+| Erro | `/404` | qualquer endereço inexistente mostra essa página com status 404 |
+
+O `/redirect` é pensado para QR code no cartão de visitas, na van e na bio do Instagram: reúne site, Instagram, Facebook, telefone (com botão de SMS) e email.
 
 ## Configuração pendente
 
-- [ ] **Formspree:** trocar `YOUR_FORM_ID` em `index.html` (atributo `data-endpoint` do formulário) pelo ID real do formulário.
+- [x] **Formulário:** `form01` envia para o **Web3Forms** (alerta por email) e para o **webhook** de leads ao mesmo tempo, com página de origem e UTMs dos anúncios. Chave e webhook ficam nos atributos `data-web3forms-key` e `data-webhook` do formulário no `index.html`.
 - [x] **Reviews:** três depoimentos reais de clientes (Mark S., Sarah L. e Robert M.). Quando o Google Business Profile estiver ativo, vale linkar a página de avaliações.
 - [ ] **Licença e seguro:** só usar "Licensed & Insured" depois que os documentos forem emitidos.
-- [ ] **HSTS:** ativar a linha `Strict-Transport-Security` no `.htaccess` quando o HTTPS do domínio final estiver confirmado.
+- [ ] **Facebook:** confirmar a URL da página (hoje `facebook.com/firsttierpainting`) no `index.html` e no `redirect.html` assim que ela for criada.
+- [ ] **HSTS:** ativar a linha `Strict-Transport-Security` no `.htaccess` quando o HTTPS do domínio estiver confirmado.
+- [ ] **Páginas legais:** os textos de Privacy Policy e Terms of Use são um modelo sólido para pequenas empresas nos EUA, mas não substituem a revisão de um advogado.
 
-### Migração para o domínio definitivo
+### Domínio
 
-Trocar `first.escolats.com.br` pelo domínio final em `index.html` (canonical, Open Graph e dados estruturados), `robots.txt`, `sitemap.xml` e `llms.txt`.
-
-O bloqueio de indexação (`X-Robots-Tag: noindex`) vale **apenas** para o host de teste e desliga sozinho no domínio novo.
+O site está configurado para **https://firsttierpainting.com** (canonical, Open Graph, dados estruturados, sitemap, robots e llms). O antigo host de teste `first.escolats.com.br` continua recebendo `X-Robots-Tag: noindex` pelo `.htaccess`, para não competir com o domínio oficial no Google.
 
 ## Contato do cliente
 
 **First Tier Painting**: Worcester, MA 01607
-📱 [(407) 305-1727](tel:+14073051727) · ✉️ [Info@firsttierpainting.com](mailto:Info@firsttierpainting.com) · 📷 [@firsttierpainting](https://www.instagram.com/firsttierpainting/)
+📱 [(407) 305-1727](tel:+14073051727) · ✉️ [firsttierpainting.com@firsttierpainting.com](mailto:firsttierpainting.com@firsttierpainting.com) · 📷 [@firsttierpainting](https://www.instagram.com/firsttierpainting/)
 
 ---
 

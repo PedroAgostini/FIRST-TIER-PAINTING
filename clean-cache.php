@@ -1,7 +1,7 @@
 <?php
 /**
  * First Tier Painting | Clean cache
- * Open https://first.escolats.com.br/clean-cache to wipe this browser's
+ * Open https://firsttierpainting.com/clean-cache to wipe this browser's
  * cached copy of the site (CSS, JS, images, local data) after a deploy.
  * It only affects the browser that opens it. Needs HTTPS.
  */

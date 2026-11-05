@@ -1,16 +1,24 @@
 {
+  "id": "/",
   "name": "First Tier Painting",
   "short_name": "First Tier",
   "description": "Interior, exterior and cabinet painting in Worcester and Central Massachusetts. Free estimates.",
   "lang": "en-US",
+  "dir": "ltr",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
+  "orientation": "portrait",
   "theme_color": "#121E30",
   "background_color": "#F5F7FB",
+  "categories": ["business", "lifestyle"],
   "icons": [
     { "src": "/android-chrome-192x192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
     { "src": "/android-chrome-512x512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
     { "src": "/maskable-icon-512x512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Free Estimate", "short_name": "Estimate", "url": "/#estimate", "icons": [{ "src": "/android-chrome-192x192.png", "sizes": "192x192" }] },
+    { "name": "Contact Card", "short_name": "Contact", "url": "/redirect", "icons": [{ "src": "/android-chrome-192x192.png", "sizes": "192x192" }] }
   ]
 }

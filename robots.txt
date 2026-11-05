@@ -1,21 +1,23 @@
 # First Tier Painting
-# Test environment: first.escolats.com.br
-# The test host also sends "X-Robots-Tag: noindex" from .htaccess,
-# so it stays out of search results until the real domain goes live.
+# https://firsttierpainting.com
 
 User-agent: *
 Allow: /
 Disallow: /404
 Disallow: /clean-cache
+Disallow: /redirect
 
 # AI crawlers: allowed to read the public site (see /llms.txt)
 User-agent: GPTBot
 Allow: /
+Disallow: /clean-cache
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /clean-cache
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /clean-cache
 
-Sitemap: https://first.escolats.com.br/sitemap.xml
+Sitemap: https://firsttierpainting.com/sitemap.xml

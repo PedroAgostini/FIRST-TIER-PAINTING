@@ -98,12 +98,57 @@
     if (e.key === 'Enter' && e.target.tagName === 'INPUT' && current < 3) { e.preventDefault(); btnNext.click(); }
   });
 
+  /* Lead delivery: Web3Forms + webhook */
+  const WEB3FORMS_URL = 'https://api.web3forms.com/submit';
+
+  // Where the visitor came from (ad campaign, page), for lead attribution
+  const tracking = () => {
+    const params = new URLSearchParams(window.location.search);
+    const out = { page_url: window.location.href.split('#')[0], referrer: document.referrer || '', submitted_at: new Date().toISOString() };
+    ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid', 'fbclid'].forEach((key) => {
+      if (params.get(key)) out[key] = params.get(key);
+    });
+    return out;
+  };
+
+  const sendWeb3Forms = async (lead) => {
+    const res = await fetch(WEB3FORMS_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({
+        access_key: wizard.dataset.web3formsKey,
+        subject: `New estimate request: ${lead.services} (${lead.zip})`,
+        from_name: 'First Tier Painting Website',
+        replyto: lead.email || undefined,
+        botcheck: '',
+        ...lead
+      })
+    });
+    const json = await res.json().catch(() => ({}));
+    return res.ok && json.success !== false;
+  };
+
+  const sendWebhook = async (lead) => {
+    const url = wizard.dataset.webhook;
+    if (!url) return false;
+    const body = JSON.stringify({ source: 'firsttierpainting.com', ...lead });
+    try {
+      const res = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body, keepalive: true });
+      return res.ok;
+    } catch (err) {
+      // The webhook may not allow cross-origin JSON; resend as a simple request so it still arrives.
+      await fetch(url, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain' }, body, keepalive: true });
+      return false; // delivered blind, so it does not count as a confirmation
+    }
+  };
+
   wizard.addEventListener('submit', async (e) => {
     e.preventDefault();
     if (current !== 3 || !valid(3)) return;
     showErr('send', false);
     showErr('spam', false);
     showErr('repeat', false);
+    showErr('email', false);
 
     // Antispam: bots get a fake success and nothing is sent
     const spam = window.FTAntispam ? window.FTAntispam.check(wizard) : '';
@@ -114,10 +159,12 @@
     }
     if (spam === 'links') { showErr('spam', true); return; }
     if (spam === 'repeat') { showErr('repeat', true); return; }
+    if (spam === 'email') { showErr('email', true); return; }
 
     const data = new FormData(wizard);
     const services = data.getAll('services').join(', ');
-    const payload = {
+    const lead = {
+      form_id: wizard.dataset.formId,
       services,
       zip: data.get('zip'),
       timeline: data.get('timeline'),
@@ -126,24 +173,17 @@
       phone: data.get('phone'),
       email: data.get('email'),
       contact_preference: data.get('contact_pref'),
-      _gotcha: data.get('_gotcha'),
-      _subject: `New estimate request: ${services} (${data.get('zip')})`
+      ...tracking()
     };
-    const endpoint = wizard.dataset.endpoint;
     const label = btnSubmit.childNodes[0];
     btnSubmit.disabled = true;
     label.textContent = 'Sending ';
     try {
-      if (endpoint.includes('YOUR_FORM_ID')) {
-        console.warn('[First Tier] Formspree ID not set. Request not sent:', payload);
-      } else {
-        const res = await fetch(endpoint, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-          body: JSON.stringify(payload)
-        });
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      }
+      // The lead goes to Web3Forms (email alert) and to the CRM webhook at the same time.
+      // It counts as delivered when at least one of them confirms.
+      const [mail, hook] = await Promise.allSettled([sendWeb3Forms(lead), sendWebhook(lead)]);
+      const delivered = (mail.status === 'fulfilled' && mail.value) || (hook.status === 'fulfilled' && hook.value);
+      if (!delivered) throw new Error('Lead not delivered');
       if (window.FTAntispam) window.FTAntispam.markSent();
       wizard.classList.add('is-sent');
       done.hidden = false;

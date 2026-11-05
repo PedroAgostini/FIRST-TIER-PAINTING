@@ -8,7 +8,7 @@ web
 
 ## Stack
 
-Static HTML/CSS/JS, no build step. GSAP + ScrollTrigger and Three.js from CDN. Estimate form posts to a configurable Formspree endpoint that emails Info@firsttierpainting.com.
+Static HTML/CSS/JS, no build step. GSAP + ScrollTrigger and Three.js from CDN. Estimate form (form01) posts to Web3Forms (email alert) and to the Eu Sou TS lead webhook (ironwarden.eusouts.com) at the same time, with UTM and page attribution.
 
 ## Users
 
@@ -26,7 +26,7 @@ Owner operated: the people who quote the job are the people who paint it. Built 
 
 - Leads prefer Text Message; estimates are sent by text. First contact by call, then a site visit when needed.
 - Hours: Monday to Saturday, about 7 AM to 7 PM.
-- Phone: +1 (407) 305-1727. Email: Info@firsttierpainting.com. Instagram: @FirstTierpainting. Address: 328 Greenwood Street, Worcester, MA 01607.
+- Phone: +1 (407) 305-1727. Email: firsttierpainting.com@firsttierpainting.com. Instagram: @FirstTierpainting. Address: 328 Greenwood Street, Worcester, MA 01607.
 - Seasonality: winter favors interior work, summer favors exterior.
 
 ## Capabilities and Constraints
