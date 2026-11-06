@@ -3,7 +3,7 @@
   Client: First Tier Painting
   Site: https://firsttierpainting.com
   Location: Worcester, Massachusetts, USA
-  Contact: firsttierpainting.com@firsttierpainting.com
+  Contact: Info@firsttierpainting.com
   Instagram: @firsttierpainting
 
   Design and development: Eu Sou TS

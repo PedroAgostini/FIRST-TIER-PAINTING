@@ -26,7 +26,7 @@ Owner operated: the people who quote the job are the people who paint it. Built 
 
 - Leads prefer Text Message; estimates are sent by text. First contact by call, then a site visit when needed.
 - Hours: Monday to Saturday, about 7 AM to 7 PM.
-- Phone: +1 (407) 305-1727. Email: firsttierpainting.com@firsttierpainting.com. Instagram: @FirstTierpainting. Address: 328 Greenwood Street, Worcester, MA 01607.
+- Phone: +1 (407) 305-1727. Email: Info@firsttierpainting.com. Instagram: @FirstTierpainting. Address: 328 Greenwood Street, Worcester, MA 01607.
 - Seasonality: winter favors interior work, summer favors exterior.
 
 ## Capabilities and Constraints
