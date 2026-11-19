@@ -146,7 +146,7 @@ O site está configurado para **https://firsttierpainting.com** (canonical, Open
 ## Contato do cliente
 
 **First Tier Painting**: Worcester, MA 01607
-📱 [(407) 305-1727](tel:+14073051727) · ✉️ [Info@firsttierpainting.com](mailto:Info@firsttierpainting.com) · 📷 [@firsttierpainting](https://www.instagram.com/firsttierpainting/)
+📱 [(508) 648-7688](tel:+15086487688) · ✉️ [Info@firsttierpainting.com](mailto:Info@firsttierpainting.com) · 📷 [@firsttierpainting](https://www.instagram.com/firsttierpainting/)
 
 ---
 
