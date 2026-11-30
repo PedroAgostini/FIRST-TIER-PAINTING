@@ -29,10 +29,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&family=Lexend+Zetta:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="preload" as="image" href="assets/fotos/holiday/thanksgiving-mobile.webp" media="(max-width: 1023px)">
-  <link rel="preload" as="image" href="assets/fotos/holiday/thanksgiving-desktop.webp" media="(min-width: 1024px)">
+  <link rel="preload" as="image" href="assets/fotos/hero/fachada-board-batten.jpg">
   <link rel="stylesheet" href="assets/css/styles.css?v=20261105c">
-  <link rel="stylesheet" href="assets/css/holiday.css?v=20261123">
 
   <script type="application/ld+json">
   {
@@ -110,16 +108,17 @@
   </header>
 
   <main id="main">
-    <!-- Thanksgiving hero (seasonal) -->
-    <section class="hero hero--holiday" id="top">
-      <picture class="holiday-bg">
-        <source media="(min-width: 1024px)" srcset="assets/fotos/holiday/thanksgiving-desktop.webp" width="1920" height="800">
-        <img src="assets/fotos/holiday/thanksgiving-mobile.webp" alt="" width="1080" height="1950" fetchpriority="high">
-      </picture>
-      <div class="hero-copy holiday-copy">
-        <h1>Worcester Fresh <br>for the Holidays.</h1>
-        <p>Thankful for a busy year across Central Massachusetts, and ready for your interiors and cabinets: on schedule, zero mess.</p>
-        <a class="btn btn-tier" href="#start">Start My Holiday Project <svg class="ic"><use href="#i-arrow"/></svg></a>
+    <section class="hero" id="top">
+      <img class="hero-bg" src="assets/fotos/hero/fachada-board-batten.jpg" alt="" width="1600" height="1200" fetchpriority="high">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1 class="display">Stop Living with Faded Siding and <span class="tier">Peeling Walls.</span></h1>
+          <p class="lede">Massachusetts weather ruins exteriors fast. We protect your Worcester home with durable coatings that stay sharp for years.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-tier" href="#start">Start My Project Today <svg class="ic"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn-outline" href="sms:+15086487688"><svg class="ic"><use href="#i-text"/></svg>Text (508) 648-7688</a>
+          </div>
+        </div>
       </div>
     </section>
 
