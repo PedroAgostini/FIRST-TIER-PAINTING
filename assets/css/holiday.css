@@ -10,7 +10,7 @@
 .holiday-bg img { position: absolute; left: 0; bottom: 0; z-index: -1; display: block; width: 100%; height: auto; max-width: none; }
 .holiday-copy { display: grid; justify-items: center; gap: 18px; max-width: 520px; margin-inline: auto; }
 .holiday-copy h1 { font-size: clamp(2rem, 1rem + 4.6vw, 3rem); font-weight: 800; line-height: 1.05; letter-spacing: -.02em; text-wrap: balance; color: var(--white); }
-.holiday-copy p { font-size: 1rem; line-height: 1.45; max-width: 38ch; color: rgba(255, 255, 255, .9); text-wrap: balance; }
+.holiday-copy p { font-size: 1.125rem; line-height: 1.5; max-width: 38ch; color: rgba(255, 255, 255, .9); text-wrap: balance; }
 /* the estimate card sits right below the banner, never over the artwork */
 .start { margin-top: 0; padding-top: 24px; }
 
@@ -19,6 +19,10 @@
   .holiday-bg img { inset: 0; height: 100%; object-fit: cover; object-position: 50% 50%; }
   .holiday-copy { justify-items: start; gap: clamp(14px, 1.3vw, 24px); margin: 0; max-width: 38vw; }
   .holiday-copy h1 { font-size: 3.25vw; white-space: nowrap; }
-  .holiday-copy p { font-size: clamp(.95rem, 1.1vw, 1.5rem); max-width: 30vw; text-wrap: pretty; }
+  .holiday-copy p { font-size: clamp(1rem, 1.35vw, 1.6rem); max-width: 32vw; text-wrap: pretty; }
   .start { padding-top: 32px; }
 }
+/* legibility: soft shadow under the copy */
+.holiday-copy h1, .holiday-title { text-shadow: 0 2px 14px rgba(0, 0, 0, .38); }
+.holiday-copy p, .holiday-sub { text-shadow: 0 2px 10px rgba(0, 0, 0, .38); }
+
