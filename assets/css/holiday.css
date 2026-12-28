@@ -1,7 +1,7 @@
-/* Christmas hero (seasonal). Remove this file, its <link> and the .hero--holiday markup to restore the regular hero. */
+/* New Year hero (seasonal). Remove this file, its <link> and the .hero--holiday markup to restore the regular hero. */
 .hero--holiday {
-  --art: 71vw; /* height of the artwork at the bottom of the phone banner */
-  background: #700E14;
+  --art: 74vw; /* height of the artwork at the bottom of the phone banner */
+  background: #040915;
   color: var(--white);
   padding: 40px var(--gutter) calc(var(--art) + 36px);
   text-align: center;
